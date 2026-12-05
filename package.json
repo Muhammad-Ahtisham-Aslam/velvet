@@ -1,0 +1,10 @@
+{
+  "name": "velvet-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "THE VELVET — official site + secured management portals + total IndexedDB backup system",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
